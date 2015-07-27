@@ -42,6 +42,7 @@ you must adjust the parameters in train.py - specifically, decrease the batch_si
 After you've finished training your model, it's time to generate some music!
 Type the following command into Terminal:
 >    python generate.py
+
 After some amount of time, you should have a file called generated_song.wav
 
 Future work:
