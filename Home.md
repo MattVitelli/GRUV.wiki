@@ -5,9 +5,13 @@ GRUV is an open-source project focusing on algorithmic music generation.
 In order to use GRUV, you will first need to install the following dependencies:
 
 Theano: http://deeplearning.net/software/theano/#download
+
 Keras: https://github.com/fchollet/keras.git
+
 NumPy: http://www.numpy.org/
+
 SciPy: http://www.scipy.org/
+
 LAME: http://lame.sourceforge.net/
 
 Once that's taken care of, you can try training a model of your own as follows:
