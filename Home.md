@@ -2,6 +2,7 @@ Welcome to the GRUV wiki!
 
 GRUV is an open-source project focusing on algorithmic music generation.
 
+# Dependencies
 In order to use GRUV, you will first need to install the following dependencies:
 
 Theano: http://deeplearning.net/software/theano/#download
@@ -15,13 +16,13 @@ SciPy: http://www.scipy.org/
 LAME: http://lame.sourceforge.net/
 
 Once that's taken care of, you can try training a model of your own as follows:
-Step 1. Prepare the data
+# Step 1. Prepare the data
 Copy your music into ./datasets/YourMusicLibrary/ and type the following command into Terminal:
 python convert_directory.py
 
 This will convert all mp3s in ./datasets/YourMusicLibrary/ into WAVs and convert the WAVs into a useful representation for the deep learning algorithms.
 
-Step 2. Train your model
+# Step 2. Train your model
 At this point, you should have four files named YourMusicLibraryNP_x.npy, YourMusicLibraryNP_y.npy, YourMusicLibraryNP_var.npy, and YourMusicLibraryNP_mean.npy.
 
 YourMusicLibraryNP_x contains the input sequences for training
@@ -37,6 +38,7 @@ If you get an error of the following form:
 Error allocating X bytes of device memory (out of memory). Driver report Y bytes free and Z bytes total
 you must adjust the parameters in train.py - specifically, decrease the batch_size to something smaller. If you still have out of memory errors, you can also decrease the hidden_dims parameter in train.py and generate.py, although this will have a significant impact on the quality of the generated music.
 
+# Generation
 After you've finished training your model, it's time to generate some music!
 Type the following command into Terminal:
 python generate.py
