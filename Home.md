@@ -18,7 +18,7 @@ LAME: http://lame.sourceforge.net/
 Once that's taken care of, you can try training a model of your own as follows:
 # Step 1. Prepare the data
 Copy your music into ./datasets/YourMusicLibrary/ and type the following command into Terminal:
-    python convert_directory.py
+>    python convert_directory.py
 
 This will convert all mp3s in ./datasets/YourMusicLibrary/ into WAVs and convert the WAVs into a useful representation for the deep learning algorithms.
 
@@ -31,7 +31,7 @@ YourMusicLibraryNP_mean contains the mean for each feature computed from the tra
 YourMusicLibraryNP_var contains the variance for each feature computed from the training set
 
 You can train your very first model by typing the following command into Terminal:
-    python train.py
+>    python train.py
 
 Training will take a while depending on the length and number of songs used
 If you get an error of the following form:
@@ -41,7 +41,7 @@ you must adjust the parameters in train.py - specifically, decrease the batch_si
 # Generation
 After you've finished training your model, it's time to generate some music!
 Type the following command into Terminal:
-    python generate.py
+>    python generate.py
 After some amount of time, you should have a file called generated_song.wav
 
 Future work:
